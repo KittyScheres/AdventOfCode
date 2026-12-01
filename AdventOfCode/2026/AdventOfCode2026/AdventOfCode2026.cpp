@@ -8,7 +8,7 @@ int main()
     std::string file = PookieHelp::ReadFileContents("../Results/Day1/input1.txt");
     std::vector<std::uint32_t> input = PookieHelp::StringListToIntegerList(PookieHelp::tokenize(file, "\r\n"));
     
-    std::cout << WaresManagement::FindTopThreeIds(input) << std::endl;
+    std::cout << WaresManagement::FindBottomThreeIds(input) << std::endl;
 
     return 0;
 }
