@@ -1,15 +1,14 @@
 #include <iostream>
 #include <cstdint>
 #include "PookieHelp.h"
-#include "Day2.h"
+#include "Day3.h"
 
 int main()
 {
-    std::string input = PookieHelp::ReadFileContents("../Results/Day2/input1.txt");
-    RoboSteppy::SetupCache();
-    std::string maximizedDistanceInput = RoboSteppy::MaximizeDistance(input);
+    std::string input = PookieHelp::ReadFileContents("../Results/Day3/input1.txt");
+    std::vector<std::string_view> forestMap = PookieHelp::tokenize(input, "\r\n");
 
-    std::cout << RoboSteppy::CountSteps(maximizedDistanceInput) << std::endl;
+    std::cout << FartFarm::ForestSquareCounter(forestMap) << std::endl;
 
     return 0;
 }
