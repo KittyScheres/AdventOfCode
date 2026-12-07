@@ -5,7 +5,6 @@
 #include <string_view>
 #include <math.h>
 
-// Disclaimer, I only bruteforced it because I thought it would be funny.
 namespace FartFarm
 {
 	constexpr char TREE_CHARACTER = '#';

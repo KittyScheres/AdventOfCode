@@ -146,6 +146,7 @@
     <ClInclude Include="Headers\Day1.h" />
     <ClInclude Include="Headers\Day2.h" />
     <ClInclude Include="Headers\Day3.h" />
+    <ClInclude Include="Headers\Day7.h" />
     <ClInclude Include="Headers\PookieHelp.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
